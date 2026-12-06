@@ -80,7 +80,7 @@ run, but the only thing you should leave behind is the edited tracker
       earlier never received the intro cap-removal — they stay Not affected.
       The backport is a cherry-pick with a NEW sha, so search by upstream
       reference/subject, not `git tag --contains`:
-        git -C ~/src/linux/stable log origin/linux-<series>.y \
+        git -C ~/src/linux/stable log v<series>..origin/linux-<series>.y \
           --grep=3f1f75536668 --grep='oversized nested action' --format='%h %s'
       Empty output on an in-window series means it is still unpatched.
       To confirm whether a series is even in-window (carries the intro),
